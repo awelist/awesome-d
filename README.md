@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of resources for the D programming language, web frameworks, async I/O engines, meta-programming toolkits, compilers, and game development libraries.
 
 D is a high-level, statically typed systems programming language combining C-like performance and low-level control with powerful abstractions such as Compile-Time Function Execution (CTFE), design by contract, template metaprogramming, and memory safety guarantees (`@safe`). This list is intended for systems engineers, backend developers, game developers, and performance-critical software architects.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -65,9 +65,9 @@ Database client drivers, query builders, and database abstractions for D project
 
 ## Related Awesome Lists
 
-- [Awesome Functional Programming](https://github.com/brandonhimpfen/awesome-functional-programming) — Purely functional languages, lambda calculus, type systems, and immutable data.
-- [Awesome Java](https://github.com/brandonhimpfen/awesome-java) — High-performance JVM frameworks, concurrency libraries, and system tools.
-- [Awesome Open Source](https://github.com/brandonhimpfen/awesome-open-source) — Best practices, licensing standards, and community management frameworks for open projects.
+- [Awesome Functional Programming](https://github.com/awelist/awesome-functional-programming) — Purely functional languages, lambda calculus, type systems, and immutable data.
+- [Awesome Java](https://github.com/awelist/awesome-java) — High-performance JVM frameworks, concurrency libraries, and system tools.
+- [Awesome Open Source](https://github.com/awelist/awesome-open-source) — Best practices, licensing standards, and community management frameworks for open projects.
 
 ## Contribute
 
